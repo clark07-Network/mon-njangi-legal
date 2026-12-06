@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité · Mon Njangi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><svg width="44" height="44" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#2F5D50"/><circle cx="50" cy="50" r="29.6" fill="none" stroke="#A9C5A0" stroke-opacity=".32" stroke-width="3"/><circle cx="50" cy="50" r="14.4" fill="#F4C463"/><circle cx="50" cy="20.4" r="8" fill="#D9774F"/><circle cx="70.9" cy="29.1" r="5.2" fill="#A9C5A0"/><circle cx="79.6" cy="50" r="5.2" fill="#FBF6EE"/><circle cx="70.9" cy="70.9" r="5.2" fill="#A9C5A0"/><circle cx="50" cy="79.6" r="5.2" fill="#FBF6EE"/><circle cx="29.1" cy="70.9" r="5.2" fill="#A9C5A0"/><circle cx="20.4" cy="50" r="5.2" fill="#FBF6EE"/><circle cx="29.1" cy="29.1" r="5.2" fill="#A9C5A0"/></svg><strong>Mon Njangi</strong></header>
+<h1>Politique de confidentialité</h1>
+<p class="muted">En vigueur le 6 décembre 2026 · application Mon Njangi pour Android</p>
+
+<p>Mon Njangi sert à tenir une tontine (njangi) entre personnes qui se connaissent. Cette page explique quelles données l'application utilise, pourquoi, qui peut les voir et comment les supprimer. En bref : pas de publicité, aucune revente, et seulement ce qu'il faut pour faire fonctionner votre njangi.</p>
+
+<h2>1. Qui est responsable</h2>
+<p>L'éditeur de l'application Mon Njangi. Pour toute question sur vos données : <a href="mailto:effoudouclark0@gmail.com">effoudouclark0@gmail.com</a>.</p>
+
+<h2>2. Les données utilisées</h2>
+<ul>
+<li><strong>Votre compte</strong> : adresse e-mail et mot de passe, ou votre compte Google. Le mot de passe est géré par Firebase Authentication (Google) : ni l'éditeur ni les autres membres ne le voient jamais.</li>
+<li><strong>Votre profil</strong> : nom affiché et, si vous le souhaitez, numéro de téléphone camerounais. Le numéro n'est visible que par vous.</li>
+<li><strong>Vos njangis</strong> : nom du groupe, montant, fréquence, règles (pénalités, caisse de secours), membres et rôles, ordre des tours, demandes d'adhésion.</li>
+<li><strong>Vos paiements déclarés</strong> : montant, date, moyen (MTN Mobile Money, Orange Money, espèces), numéro de transaction que vous saisissez, statut (déclaré, confirmé, refusé, avec le motif du refus) et qui l'a confirmé.</li>
+<li><strong>Le journal du groupe</strong> : la liste datée des actions (création, adhésions, déclarations, confirmations, changements de rôle).</li>
+<li><strong>Les rapports de plantage</strong> : si l'application plante, Firebase Crashlytics (Google) reçoit un rapport technique (modèle de téléphone, version d'Android et de l'application, trace de l'erreur, identifiant d'installation) accompagné de votre identifiant utilisateur. Le rapport ne contient jamais votre nom, votre e-mail, votre téléphone ni vos montants.</li>
+</ul>
+<p><strong>Restent sur votre téléphone</strong>, sans être envoyés : les rappels (notifications programmées par l'application elle-même), les rapports PDF que vous générez, vos préférences (thème, heures des rappels) et les actions en attente de connexion. La caméra ne sert qu'à lire un QR code d'invitation : l'image n'est ni enregistrée ni envoyée.</p>
+<p>Mon Njangi ne collecte pas votre position, vos contacts, vos photos, vos messages ni vos fichiers.</p>
+
+<h2>3. Pourquoi</h2>
+<p>Uniquement pour fournir le service que vous demandez : vous connecter, faire fonctionner vos njangis, montrer à chaque membre l'état des cotisations, garder un historique fiable, et corriger les plantages. Aucune publicité, aucun profilage, aucune vente ni location de données.</p>
+
+<h2>4. Qui voit quoi</h2>
+<ul>
+<li>Les <strong>membres d'un njangi</strong> voient son contenu : les noms et rôles des membres, l'ordre des tours, les paiements déclarés et confirmés (y compris les numéros de transaction) et le journal. C'est le principe même de la tontine : la transparence entre membres.</li>
+<li>Une personne qui n'est pas membre ne voit rien du groupe. Avec un code d'invitation, elle voit seulement le nom du njangi, sa cotisation, sa fréquence et le nom de son président, pour demander à le rejoindre.</li>
+<li>Seuls le président et le trésorier peuvent confirmer ou refuser un paiement. Chaque membre ne peut déclarer que son propre paiement.</li>
+</ul>
+<p>Ces règles sont appliquées par les serveurs (règles de sécurité Cloud Firestore), pas seulement par l'application.</p>
+
+<h2>5. Prestataires et lieu de stockage</h2>
+<p>Les données sont hébergées par <strong>Google Firebase</strong> (Authentication, Cloud Firestore, Crashlytics), qui agit comme prestataire technique. Les serveurs de Google peuvent être situés hors du Cameroun. Les échanges sont chiffrés (HTTPS). Voir la <a href="https://firebase.google.com/support/privacy">page confidentialité de Firebase</a>.</p>
+
+<h2>6. Durée de conservation</h2>
+<ul>
+<li>Votre profil et votre compte : tant que votre compte existe. Ils sont effacés dès que vous supprimez votre compte.</li>
+<li>Les données d'un njangi (paiements, journal) : tant que le groupe existe. Le journal est volontairement impossible à modifier, pour que personne ne puisse réécrire l'historique des cotisations.</li>
+<li>Les rapports de plantage : 90 jours au plus chez Crashlytics.</li>
+</ul>
+
+<h2>7. Supprimer votre compte</h2>
+<p>Dans l'application : <strong>Profil &gt; Supprimer mon compte</strong>. Votre profil (nom, e-mail, téléphone) et votre compte de connexion sont effacés définitivement. Les paiements et le journal de vos njangis restent visibles par les autres membres, avec votre nom, car leur historique doit rester complet et juste. Tous les détails : <a href="suppression-compte.html">page de suppression du compte</a>.</p>
+
+<h2>8. Vos droits</h2>
+<p>Vous pouvez à tout moment consulter et corriger votre profil dans l'application, supprimer votre compte, ou écrire à <a href="mailto:effoudouclark0@gmail.com">effoudouclark0@gmail.com</a> pour toute demande d'accès, de correction ou de suppression de vos données. Nous répondons sous 30 jours.</p>
+
+<h2>9. Enfants</h2>
+<p>Mon Njangi s'adresse aux adultes (18 ans et plus) et ne collecte pas sciemment de données sur des enfants.</p>
+
+<h2>10. Modifications</h2>
+<p>Si cette politique change, la nouvelle version est publiée sur cette page avec sa date, et un changement important est signalé dans l'application.</p>
+<footer class="muted">
+<p><a href="index.html">Accueil</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="suppression-compte.html">Supprimer mon compte</a></p>
+<p>Contact : <a href="mailto:effoudouclark0@gmail.com">effoudouclark0@gmail.com</a></p>
+</footer>
+</main>
+</body>
+</html>
